@@ -1,0 +1,3 @@
+@echo off
+echo Starting CareerPath AI (Streamlit Edition) on http://localhost:8501...
+tools\python\tools\python.exe -m streamlit run streamlit_app.py --server.port 8501
