@@ -194,7 +194,7 @@ def get_leaderboard(db: Session = Depends(get_db)):
     mock_campuses = [
         {"name": "Ananya Sen", "college": "IIT Madras", "score": 96.5, "tests": 18, "badge": "Grandmaster"},
         {"name": "Rohan Deshmukh", "college": "NIT Surathkal", "score": 93.0, "tests": 15, "badge": "Placement Pro"},
-        {"name": "Harshith Sharma", "college": "RV College of Engg", "score": 88.5, "tests": 12, "badge": "Speed Demon"},
+        {"name": "Harshith S", "college": "RV College of Engg", "score": 88.5, "tests": 12, "badge": "Speed Demon"},
         {"name": "Pooja Varma", "college": "BITS Pilani", "score": 85.0, "tests": 10, "badge": "Quant Ace"},
         {"name": "Aditya Kulkarni", "college": "COEP Pune", "score": 82.5, "tests": 14, "badge": "Aptitude Star"}
     ]

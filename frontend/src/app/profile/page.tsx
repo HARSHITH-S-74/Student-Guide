@@ -18,7 +18,7 @@ import { authApi } from "@/lib/api";
 export default function ProfilePage() {
   const { user, updateUser } = useApp();
 
-  const [fullName, setFullName] = useState(user?.full_name || "Harshith Sharma");
+  const [fullName, setFullName] = useState(user?.full_name || "Harshith S");
   const [educationLevel, setEducationLevel] = useState(user?.education_level || "Undergraduate");
   const [collegeName, setCollegeName] = useState(user?.college_name || "National Institute of Engineering");
   const [degree, setDegree] = useState(user?.degree || "B.Tech");

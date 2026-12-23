@@ -52,7 +52,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   // Default seed student user
   const [user, setUser] = useState<UserProfile | null>({
     id: "usr-student-001",
-    full_name: "Harshith Sharma",
+    full_name: "Harshith S",
     email: "student@careerpath.ai",
     role: "student",
     education_level: "Undergraduate",
@@ -141,7 +141,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         updated.full_name = "Dr. Rajesh Raman (Admin)";
         updated.email = "admin@careerpath.ai";
       } else {
-        updated.full_name = "Harshith Sharma";
+        updated.full_name = "Harshith S";
         updated.email = "student@careerpath.ai";
       }
       setUser(updated);

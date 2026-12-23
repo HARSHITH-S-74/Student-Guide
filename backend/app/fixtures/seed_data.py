@@ -30,7 +30,7 @@ def seed_database(db: Session):
         id="usr-student-001",
         email="student@careerpath.ai",
         password_hash=hash_pw("Student@123"),
-        full_name="Harshith Sharma",
+        full_name="Harshith S",
         role="student",
         created_at=datetime.utcnow(),
     )

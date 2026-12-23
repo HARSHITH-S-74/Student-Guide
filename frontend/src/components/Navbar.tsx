@@ -238,7 +238,7 @@ export function Navbar({ onMenuToggle }: { onMenuToggle?: () => void }) {
               <div className="absolute right-0 mt-2 w-56 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl p-2 z-50">
                 <div className="px-3 py-2 border-b border-slate-100 dark:border-slate-800">
                   <p className="text-xs font-bold text-slate-900 dark:text-white truncate">
-                    {user?.full_name || "Harshith Sharma"}
+                    {user?.full_name || "Harshith S"}
                   </p>
                   <p className="text-[11px] text-slate-500 dark:text-slate-400 truncate">
                     {user?.email || "student@careerpath.ai"}
